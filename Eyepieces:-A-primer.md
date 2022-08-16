@@ -6,11 +6,13 @@ Secondary factors include eye relief and “apparent” field of view.  Eye reli
 
 Correction and AFOV are by far the most expensive factors (escalating prices into the hundreds).
 
-For new astronomers, the recommendation is often one each for low power and high power - for planets, and large deep sky objects.  Correction and huge AFOV aren’t important considerations at this stage:  A $20-30 eyepiece works just fine without obvious issues - a 6mm (200x) and 25mm (48x) are delightful for a beginner telescope with 900 to 1200mm focal length.In my opinion, an eyepiece is about a 40% contribution to what you see - but it shouldn’t be that much of your budget.
+For new astronomers, the recommendation is often one each for low power and high power - for planets, and large deep sky objects.  Correction and huge AFOV aren’t important considerations at this stage:  A $20-30 eyepiece works just fine without obvious issues - a 6mm (200x) and 25mm (48x) are delightful for a beginner telescope with 900 to 1200mm focal length.  
 
 
 
 
 ![image](https://user-images.githubusercontent.com/111394688/185003729-22376ce7-89b8-49f0-9327-f113673b6b32.png)
 
-Pictured: From left to right: 2x Barlow 2", 4mm Lacerta UWAN, 7mm Lacerta UWAN, 11mm ES, 16mm UWAN, 30mm UFF, 32mm Plossl for scale. All have an AFOV of 82 degrees, except for the 30mm (70 degreesn 
+Pictured: From left to right: 2x Barlow 2", 4mm Lacerta UWAN, 7mm Lacerta UWAN, 11mm ES, 16mm UWAN, 30mm UFF, 32mm Plossl for scale. All have an AFOV of 82 degrees, except for the 30mm (70 degrees) and the plossl, (52 degrees).
+
+A go-to recommendation for beginners is a 58 degree "Planetary" or 65 degree "goldline" (SVBONY, Orion, Agena etc) in the size that gets you as close to 150-200x as possible.  Pair with a single low power eyepiece (a 25 to 32mm plossl, a 23mm aspheric etc.)
