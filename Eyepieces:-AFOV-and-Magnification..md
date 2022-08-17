@@ -16,7 +16,7 @@ Wider fields bring other advantages: a 15mm eyepiece with an 82 degree field wil
 
 I looked at the moon in two such eyepieces: at FL:900mm, the entire moon fits into the view.  But the former has almost twice the magnification.  The impression was less of looking at the moon through a telescope, but peering at it through the window of Apollo.  I could still see the entire face of the moon, but details dominate the view. Tiny craters, rilles, seas snap into focus.
 
-In this example, the eyepieces would be ~$20 and 200, respectively. The beginner is better served with putting that $180 into more aperture, which would stretch views further than a pricey ocular. But the experienced amateur, long between upgrades in aperture, might stretch their views much further with a nicer eyepiece.
+**In this example, the eyepieces would be ~$200 and 20, respectively. The beginner is better served with putting that $180 into more aperture, which would stretch views further than a pricey ocular. But the experienced amateur, long between upgrades in aperture, might stretch their views much further with a nicer eyepiece.**
 
 
 ![image](https://user-images.githubusercontent.com/111394688/185004502-60686393-628a-4b2c-92d2-7346eeb5e180.png)
