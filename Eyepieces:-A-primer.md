@@ -24,6 +24,8 @@ A go-to recommendation for beginners is a 58 degree "Planetary" or 65 degree "go
 
 Barlows: Experienced hobbyists often like at least a small collection of eyepieces.  This is mainly focused on nicely framing any given target - enough magnification to make it clear, not so much that you lose some.  But most Hadley users are likely only looking at the moon, planets and a few large/bright deep sky objects (similar in scale to the moon) - without targets filling in the sizes between "tiny planet" and "moon" - there's no want or need of different power steps, at least in my opinion.
 
-I only recommend extra eyepieces to users who have enough experience to answer this with confidence: "What exact niche will the new eyepiece serve? And why would it do that much better than my other eyepieces?"
+**I only recommend extra eyepieces to users who have enough experience to answer this with confidence: "What exact niche will the new eyepiece serve? And why would it do that much better than my other eyepieces?"**
 EX: I grabbed a 38mm  Q70 for my large dobsonian, to serve as a largest possible "true field" and see huge extended structures.
 EX: I am in the market for a quality 4mm, to serve as a high power eyepiece in certain extremely short telescopes, as well as to push my biggest telescope beyond 400x magnification, without the added glass of a barlow.
+
+Find some nebulae/deep sky stuff that your high power dims too much, but is too small in your low power? That's a good reason.
