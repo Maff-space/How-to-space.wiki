@@ -18,7 +18,9 @@ Pictured: From left to right: 2x Barlow 2", 4mm Lacerta UWAN, 7mm Lacerta UWAN, 
 A go-to recommendation for beginners is a 58 degree "Planetary" or 65 degree "goldline" (SVBONY, Orion, Agena etc) in the size that gets you as close to 150-200x as possible.  Pair with a single low power eyepiece (a 25 to 32mm plossl, a 23mm aspheric etc.)
 
 
-FAQ/ do I need a barlow/ other eyepieces?
+
+
+**FAQ/ do I need a barlow/ other eyepieces?**
 
 Barlows: Experienced hobbyists often like at least a small collection of eyepieces.  This is mainly focused on nicely framing any given target - enough magnification to make it clear, not so much that you lose some.  But most Hadley users are likely only looking at the moon, planets and a few large/bright deep sky objects (similar in scale to the moon) - without targets filling in the sizes between "tiny planet" and "moon" - there's no want or need of different power steps, at least in my opinion.
 
