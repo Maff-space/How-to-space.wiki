@@ -1,4 +1,6 @@
-Single exposures on planets are often disappointing.  So how can we really capture the planets, the real stars of backyard astronomy?
+
+**This is detail scarce - but should leave the reader with enough to make informed google searches and answer a few questions.**
+Single exposures on planets are often disappointing.  So how can we properly capture the planets, the real stars of backyard astronomy?
 
 You've probably heard that visual setups are poorly optimized for astrophotography.  But planets, being extremely bright targets, don't need long exposures.  Quite the contrary, they want extremely short exposures, and as many as possible.  So an untracked setup works, and unlike with AP, you want more aperture (and the resolution that comes with it).  High FPS video is ideal -- why?  At the eyepiece, the view of a planet is undulating and turbulent - this is the miles of air we are peering through.  Sometimes, it permits a sharper view on a tiny subset of the image - a "lucky" frame is produced.  Sophisticated software can process and merge these images.
 
