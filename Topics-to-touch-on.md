@@ -1,0 +1,5 @@
+-Brief buyer's guide, just for anti-powerseeker measures?
+-touch on how to add (all over my media too) how to phrase that DSO's are within reach
+-h
+-finding things
+-
