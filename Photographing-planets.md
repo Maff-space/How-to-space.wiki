@@ -10,3 +10,12 @@ This whole process is called "lucky imaging."  How can you start? A modest dobso
 
 
 To process, a workflow using PIPP and Registax is usually recommended.  It might take an hour or so of tweaking to get your first few nice results.
+
+
+
+An example "before" (a typical frame of a 20 second/1200 frame video)
+![image](https://user-images.githubusercontent.com/111394688/192882356-b1b7557e-134e-455e-9c32-25810da1f8a2.png)
+
+And the result, from a few hours processing: (note that wavelet sharpening in Registax and wavelet decomposition/high pass in GIMP helped)
+
+![image](https://user-images.githubusercontent.com/111394688/192882503-92442f15-c2ad-4a0a-9d15-901e913d5f96.png)
